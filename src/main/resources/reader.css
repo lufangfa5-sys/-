@@ -1,0 +1,94 @@
+.root {
+    -fx-font-family: "Microsoft YaHei UI";
+    -fx-font-size: 12px;
+    -fx-background-color: transparent;
+    -fx-base: #242d28;
+    -fx-accent: #b8d6a2;
+    -fx-focus-color: #b8d6a2;
+    -fx-faint-focus-color: #b8d6a226;
+    -fx-control-inner-background: #242c26;
+    -fx-text-fill: #e9eddf;
+}
+.label, .check-box { -fx-text-fill: #e9eddf; }
+.header {
+    -fx-background-color: #242c27;
+    -fx-padding: 12px 14px;
+    -fx-border-color: transparent transparent #39463b transparent;
+}
+.footer {
+    -fx-background-color: #242c27;
+    -fx-padding: 9px 14px;
+    -fx-border-color: #39463b transparent transparent transparent;
+}
+.brand, .empty-icon {
+    -fx-alignment: center;
+    -fx-font-weight: bold;
+    -fx-text-fill: #c6e1ad;
+    -fx-background-color: #344438;
+    -fx-background-radius: 11px;
+}
+.brand { -fx-font-size: 15px; -fx-min-width: 38px; -fx-min-height: 38px; }
+.book-title { -fx-font-size: 15px; -fx-font-weight: bold; }
+.muted, .empty-copy { -fx-text-fill: #aab8ac; }
+.percent { -fx-text-fill: #c6e1ad; -fx-min-width: 50px; }
+.button, .menu-button, .combo-box, .color-picker {
+    -fx-background-color: #303b33;
+    -fx-background-radius: 7px;
+    -fx-padding: 6px 9px;
+    -fx-text-fill: #e9eddf;
+    -fx-cursor: hand;
+}
+.menu-button, .combo-box, .color-picker { -fx-padding: 2px; }
+.button:hover, .menu-button:hover, .combo-box:hover, .color-picker:hover {
+    -fx-background-color: #414f43;
+}
+/* Windows layered windows route fully transparent pixels to the window underneath. */
+.button.transparent-next {
+    -fx-background-color: rgba(255, 255, 255, 0.008);
+    -fx-border-color: rgba(255, 255, 255, 0.60);
+    -fx-border-radius: 7px;
+    -fx-padding: 6px 12px;
+    -fx-text-fill: #fffaf0;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.75), 4px, 0.3, 0, 1px);
+}
+.button.transparent-next:hover { -fx-border-color: #fffaf0; }
+.icon-button { -fx-font-size: 15px; -fx-min-width: 30px; -fx-padding: 3px 7px; }
+.close-button:hover { -fx-background-color: #783f38; }
+.primary { -fx-background-color: #c6e1ad; -fx-text-fill: #1a281d; -fx-font-weight: bold; }
+.primary:hover { -fx-background-color: #d7ecc6; }
+.empty {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #2d3a31, #1b231e 65%);
+}
+.empty-icon { -fx-font-size: 29px; -fx-min-width: 70px; -fx-min-height: 70px; -fx-background-radius: 21px; }
+.empty-title { -fx-font-size: 30px; -fx-font-weight: bold; }
+.empty-copy { -fx-font-size: 13px; }
+.empty .primary { -fx-padding: 9px 18px; }
+.drawer {
+    -fx-background-color: #242e27;
+    -fx-border-color: transparent #3a4b3e transparent transparent;
+    -fx-padding: 13px 12px;
+}
+.drawer-title { -fx-font-size: 18px; -fx-font-weight: bold; }
+.section-title { -fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #c6e1ad; -fx-padding: 11px 0 1px; }
+.text-input {
+    -fx-background-color: #202923;
+    -fx-background-radius: 7px;
+    -fx-text-fill: #e9eddf;
+    -fx-prompt-text-fill: #a0afa3;
+}
+.list-view, .scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; }
+.list-cell { -fx-background-color: transparent; -fx-text-fill: #e9eddf; -fx-padding: 8px; }
+.list-cell:filled:hover { -fx-background-color: #303e33; }
+.list-cell:filled:selected { -fx-background-color: #435540; }
+.shelf-title { -fx-font-weight: bold; }
+.progress-bar { -fx-pref-height: 8px; -fx-cursor: hand; }
+.progress-bar > .track { -fx-background-color: #3a483d; -fx-background-radius: 5px; }
+.progress-bar > .bar { -fx-background-color: #c6e1ad; -fx-background-radius: 5px; -fx-padding: 3px; -fx-background-insets: 0; }
+.scroll-bar { -fx-background-color: transparent; }
+.scroll-bar > .thumb { -fx-background-color: #859481; -fx-background-radius: 8px; }
+.scroll-bar .increment-button, .scroll-bar .decrement-button { -fx-padding: 0; }
+.context-menu, .reader-dialog, .reader-dialog > .header-panel {
+    -fx-background-color: #2c382f;
+}
+.context-menu .menu-item:focused { -fx-background-color: #435540; }
+.text-area .content { -fx-background-color: #202923; }
