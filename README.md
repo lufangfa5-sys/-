@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Java Glass Reader 1.0.2
 
 Windows 11 x64 本地悬浮小说阅读器。安装包和便携目录都附带 Java 运行时。安装时运行 MSI，使用便携版本时直接打开目录中的 JavaGlassReader.exe。
@@ -29,4 +30,6 @@ mvn '-Dglassreader.desktopTest=true' '-DargLine=-Xmx192m' test
 ~~~
 
 测试包括 TXT 编码和分章、EPUB 2 NCX、EPUB 3 Navigation、书库副本管理、进度恢复，以及 100 万至 2,000 万字的合成 TXT 和 EPUB。Windows 桌面集成测试检查透明窗口、独立不透明度、置顶、翻页和鼠标穿透的窗口样式。
+=======
+>>>>>>> origin/main
 
